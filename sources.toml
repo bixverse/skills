@@ -1,0 +1,23 @@
+# One table per skill, keyed by the skill's `name`. `tag` is a glob over the
+# origin's tags; the newest match is mirrored, and the part after the literal
+# prefix is the version written to `.bixverse-version`.
+
+[bixverse-python]
+repo = "bixverse/bixverse-rs"
+path = "python/bixverse/_skill"
+tag = "py-v*"
+
+[bixverse]
+repo = "GregorLueg/bixverse"
+path = "inst/skills/bixverse"
+tag = "v*"
+
+[bixverse-gpu]
+repo = "GregorLueg/bixverse.gpu"
+path = "inst/skills/bixverse-gpu"
+tag = "v*"
+
+[genewalkr]
+repo = "GregorLueg/genewalkR"
+path = "inst/skills/genewalkr"
+tag = "v*"
