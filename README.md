@@ -24,12 +24,6 @@ R.
 ## Do not edit `skills/`
 
 Everything under `skills/` is copied from the package repos by
-`.github/workflows/sync.yml`, daily and on every release. Fix a skill in its
+`.github/workflows/sync.yml` once a day. Fix a skill in its
 package; it lands here with the next release. To add a skill, add an entry to
 `sources.toml`.
-
-A release job can trigger the sync straight away:
-
-```bash
-gh api repos/bixverse/skills/dispatches -f event_type=skill-release
-```
