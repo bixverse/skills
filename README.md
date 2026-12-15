@@ -30,6 +30,8 @@ npx skills add bixverse/skills -s bixverse-python -g  # one skill, user-wide
 npx skills update                                     # after a package release
 ```
 
+Using bun? Swap `npx` for `bunx`, e.g. `bunx skills add bixverse/skills`.
+
 Each skill follows the latest release of its package. Pinned to an older
 version? Install the skill from the package instead, so it matches what you
 run: `bixverse skill install` in Python, `bixverse::install_agent_skill()` in
