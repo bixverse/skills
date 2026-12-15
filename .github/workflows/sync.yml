@@ -29,7 +29,10 @@ jobs:
       - name: Check npx skills discovers every skill
         run: |
           expected=$(grep -cE '^\[' sources.toml)
-          found=$(npx -y skills@latest add ./ --list 2>&1 | grep -oE 'Found [0-9]+ skills' | grep -oE '[0-9]+')
+          # Strip ANSI colours: the CLI colours the count
+          out=$(npx -y skills@latest add ./ --list 2>&1 | sed 's/\x1b\[[0-9;]*m//g')
+          echo "$out"
+          found=$(echo "$out" | grep -oE 'Found [0-9]+ skills' | grep -oE '[0-9]+' || true)
           echo "expected $expected, found $found"
           test "$expected" = "$found"
 
