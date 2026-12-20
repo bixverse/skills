@@ -20,7 +20,7 @@ them, so you can pull all of them in with one command.
 | `bixverse` | [bixverse](https://github.com/GregorLueg/bixverse) | R |
 | `bixverse-gpu` | [bixverse.gpu](https://github.com/GregorLueg/bixverse.gpu) | R |
 | `bixverse-python` | [bixverse](https://github.com/bixverse/bixverse-rs) | Python |
-| `genewalkr` | [genewalkR](https://github.com/GregorLueg/genewalkR) | R |
+| `genewalkr` | [genewalkR](https://github.com/bixverse/genewalkR) | R |
 
 ## Install
 
