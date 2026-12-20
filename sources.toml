@@ -18,6 +18,6 @@ path = "inst/skills/bixverse-gpu"
 tag = "v*"
 
 [genewalkr]
-repo = "GregorLueg/genewalkR"
+repo = "bixverse/genewalkR"
 path = "inst/skills/genewalkr"
 tag = "v*"
